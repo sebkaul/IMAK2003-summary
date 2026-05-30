@@ -1,16 +1,10 @@
-# JSX Viewer — MATV1007
+# JSX Viewer — IMAK2003
 
-A small Vite + React app that auto-discovers every `.jsx` file in `src/` and serves them as standalone, navigable pages. Built to browse the MATV1007 (microbiology) topic overviews:
+A small Vite + React app that auto-discovers every `.jsx` file in `src/` and serves them as standalone, navigable pages. Built to browse the IMAK2003 (biochemistry) exam-revision overviews:
 
-1. Introduksjon
-2. Cellebiologi
-3. Bakteriell Vekst
-4. Virus
-5. Taksonomi & Kretsløp
-6. Bioteknologi
-   1. Verktøy & teknikker
-   2. Analyseteknikker
-   3. Mutasjoner, genregulering & etikk
+1. Eksamensoversikt — strategic, high-yield exam overview
+2. Metabolismen — metabolism (glycolysis, citric acid cycle, regulation)
+3. Oksidativ Fosforylering — oxidative phosphorylation (ETC, ATP synthase, chemiosmosis)
 
 The index page lists every detected file; each topic loads lazily when you click it.
 
